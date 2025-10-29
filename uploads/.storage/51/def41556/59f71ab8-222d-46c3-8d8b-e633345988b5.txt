@@ -1,0 +1,48 @@
+$ pwd && ls -la .mgx/
+/workspace/shadcn-ui
+total 21
+drwxr-xr-x 3 root root  8192 Oct 11 04:31 .
+drwxrwxr-x 4 root root 12288 Oct 11 04:31 ..
+-rw-r--r-- 1 root root   634 Oct 11 04:31 config.yaml
+$ cat .mgx/config.yaml
+
+# MGX Configuration for shadcn-ui project
+name: "shadcn-ui"
+version: "1.0.0"
+description: "Shadcn-UI template project"
+
+# Project settings
+project:
+  type: "web"
+  framework: "next"
+  language: "typescript"
+
+# Build configuration
+build:
+  command: "npm run build"
+  output: ".next"
+  install: "npm install"
+  dev: "npm run dev"
+
+# Development server
+dev:
+  port: 3000
+  host: "localhost"
+
+# Environment
+environment:
+  node_version: "18"
+
+# Dependencies
+dependencies:
+  - "next"
+  - "react"
+  - "typescript"
+  - "tailwindcss"
+
+# Scripts
+scripts:
+  build: "npm run build"
+  dev: "npm run dev"
+  start: "npm start"
+  lint: "npm run lint"

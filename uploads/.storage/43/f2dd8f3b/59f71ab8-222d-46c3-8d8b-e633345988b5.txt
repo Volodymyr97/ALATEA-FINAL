@@ -1,0 +1,249 @@
+$ cd /workspace && pwd && ls -la
+/workspace
+total 93354
+drwxr-xr-x 449 root root 47804416 Oct 11  2025 .
+drwxr-xr-x   1 root root      108 Oct 11 04:08 ..
+-rw-rw-r--   1 root root    45032 Oct 11 04:09 .MGXEnv.json
+drwxr-xr-x   2 root root     4096 Oct 11  2025 .MGXTools
+drwxr-xr-x 145 root root 22450176 Oct 11 04:09 .git
+-rw-rw-r--   1 root root     1472 Oct 10 09:49 .gitattributes
+-rw-rw-r--   1 root root      476 Oct 10 09:49 .gitignore
+-rw-r--r--   1 root root      119 Oct 11 04:09 .timeline.json
+-rw-rw-r--   1 root root     6992 Oct 11 04:09 .wiki.md
+drwx------ 279 root root  3354624 Oct 11 04:09 alatea-landing-20250908-095800
+drwxrwxr-x   2 root root     4096 Oct 10 09:49 shadcn-ui
+drwxrwxr-x  19 root root 21921792 Oct 10 09:49 uploads
+$ mkdir -p src/app/\(site\) src/components/blocks src/components/ui src/lib src/sanity/schemas src/sanity/presentation src/styles
+
+$ pnpm install
+
+Progress: resolved 1, reused 0, downloaded 0, added 0
+ WARN  deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 18, reused 11, downloaded 4, added 0
+Progress: resolved 26, reused 13, downloaded 8, added 0
+Progress: resolved 29, reused 13, downloaded 13, added 0
+Progress: resolved 30, reused 13, downloaded 14, added 0
+Progress: resolved 104, reused 62, downloaded 31, added 0
+Progress: resolved 121, reused 66, downloaded 41, added 0
+Progress: resolved 136, reused 66, downloaded 56, added 0
+Progress: resolved 157, reused 67, downloaded 65, added 0
+Progress: resolved 172, reused 69, downloaded 80, added 0
+Progress: resolved 190, reused 71, downloaded 94, added 0
+Progress: resolved 208, reused 72, downloaded 107, added 0
+Progress: resolved 214, reused 72, downloaded 110, added 0
+Progress: resolved 225, reused 72, downloaded 124, added 0
+Progress: resolved 242, reused 74, downloaded 140, added 0
+Progress: resolved 275, reused 83, downloaded 169, added 0
+Progress: resolved 357, reused 145, downloaded 183, added 0
+ WARN  Request took 13304ms: https://registry.npmjs.org/@typescript-eslint%2Fparser
+Progress: resolved 397, reused 152, downloaded 216, added 0
+Progress: resolved 429, reused 152, downloaded 232, added 0
+ WARN  Request took 10782ms: https://registry.npmjs.org/@sanity%2Fcli
+Progress: resolved 443, reused 154, downloaded 249, added 0
+Progress: resolved 490, reused 161, downloaded 294, added 0
+Progress: resolved 550, reused 173, downloaded 343, added 0
+Progress: resolved 602, reused 176, downloaded 361, added 0
+Progress: resolved 634, reused 184, downloaded 389, added 0
+Progress: resolved 653, reused 189, downloaded 398, added 0
+Progress: resolved 696, reused 216, downloaded 413, added 0
+Progress: resolved 719, reused 218, downloaded 430, added 0
+Progress: resolved 773, reused 225, downloaded 455, added 0
+Progress: resolved 839, reused 238, downloaded 511, added 0
+Progress: resolved 879, reused 240, downloaded 554, added 0
+Progress: resolved 934, reused 245, downloaded 583, added 0
+Progress: resolved 986, reused 263, downloaded 611, added 0
+Progress: resolved 1010, reused 271, downloaded 620, added 0
+Progress: resolved 1044, reused 273, downloaded 660, added 0
+Progress: resolved 1106, reused 275, downloaded 713, added 0
+Progress: resolved 1162, reused 282, downloaded 761, added 0
+Progress: resolved 1199, reused 283, downloaded 800, added 0
+Progress: resolved 1274, reused 288, downloaded 868, added 0
+Progress: resolved 1342, reused 294, downloaded 935, added 0
+Progress: resolved 1407, reused 302, downloaded 998, added 0
+ WARN  6 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@7.1.7, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2
+Progress: resolved 1421, reused 302, downloaded 1041, added 0
+Packages: +1346
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 1421, reused 302, downloaded 1047, added 0
+Progress: resolved 1421, reused 302, downloaded 1048, added 0
+Progress: resolved 1421, reused 302, downloaded 1048, added 1
+Progress: resolved 1421, reused 302, downloaded 1048, added 51
+Progress: resolved 1421, reused 302, downloaded 1048, added 81
+Progress: resolved 1421, reused 302, downloaded 1049, added 192
+Progress: resolved 1421, reused 302, downloaded 1049, added 280
+Progress: resolved 1421, reused 302, downloaded 1049, added 335
+Progress: resolved 1421, reused 302, downloaded 1049, added 367
+Progress: resolved 1421, reused 302, downloaded 1049, added 385
+Progress: resolved 1421, reused 302, downloaded 1049, added 417
+Progress: resolved 1421, reused 302, downloaded 1049, added 419
+Progress: resolved 1421, reused 302, downloaded 1049, added 461
+Progress: resolved 1421, reused 302, downloaded 1049, added 492
+Progress: resolved 1421, reused 302, downloaded 1049, added 533
+Progress: resolved 1421, reused 302, downloaded 1049, added 666
+Progress: resolved 1421, reused 302, downloaded 1049, added 705
+Progress: resolved 1421, reused 302, downloaded 1049, added 721
+Progress: resolved 1421, reused 302, downloaded 1049, added 751
+Progress: resolved 1421, reused 302, downloaded 1049, added 759
+Progress: resolved 1421, reused 302, downloaded 1049, added 785
+Progress: resolved 1421, reused 302, downloaded 1049, added 820
+Progress: resolved 1421, reused 302, downloaded 1049, added 876
+Progress: resolved 1421, reused 302, downloaded 1049, added 924
+Progress: resolved 1421, reused 302, downloaded 1049, added 942
+Progress: resolved 1421, reused 302, downloaded 1049, added 951
+Progress: resolved 1421, reused 302, downloaded 1049, added 966
+Progress: resolved 1421, reused 302, downloaded 1049, added 1018
+Progress: resolved 1421, reused 302, downloaded 1049, added 1067
+Progress: resolved 1421, reused 302, downloaded 1049, added 1110
+Progress: resolved 1421, reused 302, downloaded 1049, added 1207
+Progress: resolved 1421, reused 302, downloaded 1049, added 1230
+Progress: resolved 1421, reused 302, downloaded 1049, added 1233
+Progress: resolved 1421, reused 302, downloaded 1049, added 1236
+Progress: resolved 1421, reused 302, downloaded 1049, added 1246
+Progress: resolved 1421, reused 302, downloaded 1049, added 1266
+Progress: resolved 1421, reused 302, downloaded 1049, added 1284
+Progress: resolved 1421, reused 302, downloaded 1049, added 1312
+Progress: resolved 1421, reused 302, downloaded 1049, added 1342
+Progress: resolved 1421, reused 302, downloaded 1049, added 1344
+Progress: resolved 1421, reused 302, downloaded 1049, added 1345
+Progress: resolved 1421, reused 302, downloaded 1049, added 1346
+Progress: resolved 1421, reused 302, downloaded 1049, added 1346, done
+
+dependencies:
++ @hookform/resolvers 3.10.0 (5.2.2 is available)
++ @radix-ui/react-dialog 1.1.15
++ @radix-ui/react-slot 1.2.3
++ @radix-ui/react-toast 1.2.15
++ @sanity/client 6.29.1 (7.12.0 is available)
++ @sanity/image-url 1.2.0
++ @sanity/ui 1.9.3 (3.1.8 is available)
++ @sanity/vision 3.99.0 (4.10.2 is available)
++ @types/nodemailer 6.4.20 (7.0.2 is available)
++ class-variance-authority 0.7.1
++ clsx 2.1.1
++ framer-motion 10.18.0 (12.23.24 is available)
++ lucide-react 0.294.0 (0.545.0 is available)
++ next 14.0.4 (15.5.4 is available)
++ nodemailer 6.10.1 (7.0.9 is available)
++ react 18.3.1 (19.2.0 is available)
++ react-dom 18.3.1 (19.2.0 is available)
++ react-hook-form 7.65.0
++ sanity 3.99.0 (4.10.2 is available)
++ tailwind-merge 2.6.0 (3.3.1 is available)
++ zod 3.25.76 (4.1.12 is available)
+
+devDependencies:
++ @types/node 20.19.20 (24.7.1 is available)
++ @types/react 18.3.26 (19.2.2 is available)
++ @types/react-dom 18.3.7 (19.2.1 is available)
++ autoprefixer 10.4.21
++ eslint 8.57.1 (9.37.0 is available) deprecated
++ eslint-config-next 14.0.4 (15.5.4 is available)
++ postcss 8.5.6
++ tailwindcss 3.4.18 (4.1.14 is available)
++ typescript 5.9.3
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: esbuild, unrs-resolver.                             │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1m 35.7s using pnpm v10.18.2
+$ pnpm run build
+
+
+> alatea-landing@0.1.0 build /workspace
+> next build
+
+ ⚠ Invalid next.config.js options detected: 
+ ⚠     Unrecognized key(s) in object: 'appDir' at "experimental"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+   ▲ Next.js 14.0.4
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./src/styles/globals.css.webpack[javascript/auto]!=!./node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[2]!./node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[3]!./src/styles/globals.css
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /workspace/tailwind.config.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1144:15)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require-hook.js:55:36
+    at Function.resolve (node:internal/modules/helpers:187:19)
+    at _resolve (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:246378)
+    at jiti (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249092)
+    at /workspace/tailwind.config.js:75:13
+    at evalModule (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:251913)
+    at jiti (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249841)
+    at /workspace/node_modules/.pnpm/tailwindcss@3.4.18_yaml@2.8.1/node_modules/tailwindcss/lib/lib/load-config.js:53:30
+    at loadConfig (/workspace/node_modules/.pnpm/tailwindcss@3.4.18_yaml@2.8.1/node_modules/tailwindcss/lib/lib/load-config.js:55:6)
+
+Import trace for requested module:
+./src/styles/globals.css.webpack[javascript/auto]!=!./node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[2]!./node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[3]!./src/styles/globals.css
+./src/styles/globals.css
+
+./src/styles/globals.css
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /workspace/tailwind.config.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1144:15)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require-hook.js:55:36
+    at Function.resolve (node:internal/modules/helpers:187:19)
+    at _resolve (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:246378)
+    at jiti (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249092)
+    at /workspace/tailwind.config.js:75:13
+    at evalModule (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:251913)
+    at jiti (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249841)
+    at /workspace/node_modules/.pnpm/tailwindcss@3.4.18_yaml@2.8.1/node_modules/tailwindcss/lib/lib/load-config.js:53:30
+    at loadConfig (/workspace/node_modules/.pnpm/tailwindcss@3.4.18_yaml@2.8.1/node_modules/tailwindcss/lib/lib/load-config.js:55:6)
+    at tryRunOrWebpackError (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:311563)
+    at __webpack_require_module__ (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:131195)
+    at __nested_webpack_require_153754__ (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:130634)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:131487
+    at symbolIterator (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/neo-async/async.js:1:14444)
+    at done (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/neo-async/async.js:1:14824)
+    at Hook.eval [as callAsync] (eval at create (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:13:28867), <anonymous>:15:1)
+    at Hook.CALL_ASYNC_DELEGATE [as _callAsync] (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:13:26021)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:130354
+    at symbolIterator (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/neo-async/async.js:1:14402)
+-- inner error --
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /workspace/tailwind.config.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1144:15)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/require-hook.js:55:36
+    at Function.resolve (node:internal/modules/helpers:187:19)
+    at _resolve (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:246378)
+    at jiti (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249092)
+    at /workspace/tailwind.config.js:75:13
+    at evalModule (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:251913)
+    at jiti (/workspace/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249841)
+    at /workspace/node_modules/.pnpm/tailwindcss@3.4.18_yaml@2.8.1/node_modules/tailwindcss/lib/lib/load-config.js:53:30
+    at loadConfig (/workspace/node_modules/.pnpm/tailwindcss@3.4.18_yaml@2.8.1/node_modules/tailwindcss/lib/lib/load-config.js:55:6)
+    at Object.<anonymous> (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[2]!/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[3]!/workspace/src/styles/globals.css:1:7)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:915116
+    at Hook.eval [as call] (eval at create (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:13:28645), <anonymous>:7:1)
+    at Hook.CALL_DELEGATE [as _call] (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:13:25915)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:131228
+    at tryRunOrWebpackError (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:311517)
+    at __webpack_require_module__ (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:131195)
+    at __nested_webpack_require_153754__ (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:130634)
+    at /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/webpack/bundle5.js:28:131487
+    at symbolIterator (/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/neo-async/async.js:1:14444)
+
+Generated code for /workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[2]!/workspace/node_modules/.pnpm/next@14.0.4_@babel+core@7.28.4_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[3]!/workspace/src/styles/globals.css
+
+Import trace for requested module:
+./src/styles/globals.css
+
+
+> Build failed because of webpack errors
+ ELIFECYCLE  Command failed with exit code 1.

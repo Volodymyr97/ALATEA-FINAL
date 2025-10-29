@@ -1,0 +1,6 @@
+$ pwd && ls -la .mgx/
+/workspace/shadcn-ui
+total 21
+drwxr-xr-x 3 root root  8192 Oct 11 04:31 .
+drwxrwxr-x 4 root root 12288 Oct 11 04:31 ..
+-rw-r--r-- 1 root root   634 Oct 11 04:31 config.yaml

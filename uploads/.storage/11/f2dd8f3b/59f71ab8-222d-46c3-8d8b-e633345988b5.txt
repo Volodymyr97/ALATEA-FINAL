@@ -1,0 +1,17 @@
+$ cd /workspace && pwd && ls -la
+/workspace
+total 93354
+drwxr-xr-x 449 root root 47804416 Oct 11  2025 .
+drwxr-xr-x   1 root root      108 Oct 11 04:08 ..
+-rw-rw-r--   1 root root    45032 Oct 11 04:09 .MGXEnv.json
+drwxr-xr-x   2 root root     4096 Oct 11  2025 .MGXTools
+drwxr-xr-x 145 root root 22450176 Oct 11 04:09 .git
+-rw-rw-r--   1 root root     1472 Oct 10 09:49 .gitattributes
+-rw-rw-r--   1 root root      476 Oct 10 09:49 .gitignore
+-rw-r--r--   1 root root      119 Oct 11 04:09 .timeline.json
+-rw-rw-r--   1 root root     6992 Oct 11 04:09 .wiki.md
+drwx------ 279 root root  3354624 Oct 11 04:09 alatea-landing-20250908-095800
+drwxrwxr-x   2 root root     4096 Oct 10 09:49 shadcn-ui
+drwxrwxr-x  19 root root 21921792 Oct 10 09:49 uploads
+$ mkdir -p src/app/\(site\) src/components/blocks src/components/ui src/lib src/sanity/schemas src/sanity/presentation src/styles
+

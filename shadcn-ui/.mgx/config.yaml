@@ -1,0 +1,40 @@
+# MGX Configuration for shadcn-ui project
+name: "shadcn-ui"
+version: "1.0.0"
+description: "Shadcn-UI template project"
+
+# Project settings
+project:
+  type: "web"
+  framework: "next"
+  language: "typescript"
+
+# Build configuration
+build:
+  command: "npm run build"
+  output: ".next"
+  install: "npm install"
+  dev: "npm run dev"
+
+# Development server
+dev:
+  port: 3000
+  host: "localhost"
+
+# Environment
+environment:
+  node_version: "18"
+
+# Dependencies
+dependencies:
+  - "next"
+  - "react"
+  - "typescript"
+  - "tailwindcss"
+
+# Scripts
+scripts:
+  build: "npm run build"
+  dev: "npm run dev"
+  start: "npm start"
+  lint: "npm run lint"

@@ -1,0 +1,38 @@
+$ pwd && ls -la
+/workspace
+total 226048
+drwxr-xr-x 707 root root 115761152 Oct 11 04:25 .
+drwxr-xr-x   1 root root       108 Oct 11 04:31 ..
+-rw-r--r--   1 root root   3649373 Oct 11 04:25 .MGXEnv.json
+drwxr-xr-x   3 root root      8192 Oct 11 04:21 .MGXTools
+-rw-r--r--   1 root root       253 Oct 11 04:12 .env.local
+-rw-r--r--   1 root root       316 Oct 11 04:12 .env.local.example
+-rw-r--r--   1 root root        39 Oct 11 04:15 .eslintrc.json
+drwxr-xr-x 252 root root  23932928 Oct 11 04:22 .git
+-rw-rw-r--   1 root root      1472 Oct 10 09:49 .gitattributes
+-rw-rw-r--   1 root root       413 Oct 11 04:15 .gitignore
+drwxr-xr-x  99 root root  62173184 Oct 11 04:17 .next
+-rw-r--r--   1 root root       853 Oct 11 04:25 .timeline.json
+-rw-r--r--   1 root root      5098 Oct 11 04:21 .wiki.md
+-rw-r--r--   1 root root      4409 Oct 11 04:15 README.md
+drwx------ 279 root root   3354624 Oct 11 04:09 alatea-landing-20250908-095800
+-rw-r--r--   1 root root       182 Oct 11 04:12 next.config.js
+drwxr-xr-x   2 root root      4096 Oct 11 04:25 node_modules
+-rw-r--r--   1 root root      1216 Oct 11 04:12 package.json
+-rw-r--r--   1 root root    469764 Oct 11 04:17 pnpm-lock.yaml
+-rw-r--r--   1 root root        81 Oct 11 04:12 postcss.config.js
+-rw-r--r--   1 root root       753 Oct 11 04:13 sanity.config.ts
+drwxrwxr-x   2 root root      4096 Oct 10 09:49 shadcn-ui
+drwxr-xr-x  41 root root    172032 Oct 11 04:13 src
+-rw-r--r--   1 root root      2125 Oct 11 04:12 tailwind.config.js
+-rw-r--r--   1 root root       737 Oct 11 04:12 tsconfig.json
+drwxrwxr-x  19 root root  21921792 Oct 10 09:49 uploads
+$ cd /workspace/shadcn-ui && pwd && ls -la
+
+/workspace/shadcn-ui
+total 113052
+drwxrwxr-x   2 root root      4096 Oct 10 09:49 .
+drwxr-xr-x 707 root root 115761152 Oct 11 04:31 ..
+$ ls -la .mgx/ 2>/dev/null || echo "No .mgx directory found"
+
+No .mgx directory found
